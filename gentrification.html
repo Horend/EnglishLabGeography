@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="gentrification">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gentrification: who gets to stay? · English for Geography</title>
+<meta name="description" content="L3 Geography English course (B2): a video on the causes and effects of gentrification in the United States.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <button class="btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="toc">&#9776; Menu</button>
+    <a class="brand" href="index.html">English for <span>Geography</span></a>
+    <span class="spacer"></span>
+    <span class="pct" id="pct" aria-hidden="true">0%</span>
+    <button class="btn" id="open-gloss" type="button">Glossary</button>
+  </div>
+  <div class="bar" id="bar" role="progressbar" aria-label="Course progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+</header>
+<div class="layout" id="layout">
+  <nav class="toc" id="toc" aria-label="Course sections">
+    <h2>Course sections</h2>
+    <ol id="toc-list"></ol>
+    <div class="score-box" id="score" aria-live="polite"></div>
+    <div class="tools">
+      <button class="btn primary" id="dl-btn" type="button">Download my answers</button>
+      <button class="btn danger ghost" id="reset-btn" type="button">Reset course</button>
+    </div>
+  </nav>
+  <main id="main" tabindex="-1">
+    <noscript><div class="item"><strong>JavaScript is required.</strong> Please enable JavaScript to use this course.</div></noscript>
+  </main>
+</div>
+<dialog id="gloss" class="drawer" aria-labelledby="gl-title">
+  <div class="dlg">
+    <div class="gl-head"><h2 id="gl-title">Glossary</h2><button class="btn" id="close-gloss" type="button">Close &#10005;</button></div>
+    <div class="gl-tools">
+      <input type="search" id="gl-q" placeholder="Search a term" aria-label="Search a term" autocomplete="off">
+      <label><input type="checkbox" id="gl-fr" checked> Show French</label>
+      <span class="gl-count" id="gl-count" aria-live="polite"></span>
+    </div>
+    <dl class="gl-list" id="gl-list"></dl>
+  </div>
+</dialog>
+<dialog id="reset-dlg" aria-labelledby="reset-t">
+  <div class="dlg">
+    <h2 id="reset-t">Reset this course?</h2>
+    <p>All your answers and your progress in this course will be erased from this browser. This cannot be undone. Download your answers first if you want to keep them.</p>
+    <div class="actions"><button class="btn danger" id="reset-yes" type="button">Yes, erase everything</button><button class="btn" id="reset-no" type="button">Cancel</button></div>
+  </div>
+</dialog>
+<script src="js/course-gentrification.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
